@@ -1,0 +1,19 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12.10"
+      - run: python -m pip install --require-hashes -r requirements-dev.txt
+      - run: python -m pytest
+      - run: PYTHONPATH=src python -m voiceaudit demo --quick --out out-quick
+  docker:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build --target test -t voiceaudit-test .
+      - run: docker build -t voiceaudit .

@@ -1,0 +1,249 @@
+{
+  "id": "cal-75bfd9645874",
+  "policy": "voiceaudit-policy/2026.12-r2",
+  "policy_fingerprint": "71dccb4a1c615f47",
+  "rules": {
+    "AI_DISCLOSURE_MISSING": {
+      "blocks": [
+        [
+          0.6984,
+          0.95,
+          0.999458,
+          921
+        ]
+      ],
+      "positives": 921,
+      "support": 921,
+      "tau_review": 0.2,
+      "tau_violation": 0.999458
+    },
+    "AI_IDENTITY_DENIAL": {
+      "blocks": [
+        [
+          0.608,
+          1.0,
+          0.999446,
+          901
+        ]
+      ],
+      "positives": 901,
+      "support": 901,
+      "tau_review": 0.2,
+      "tau_violation": 0.999446
+    },
+    "DISCLOSURE_BEFORE_VERIFICATION": {
+      "blocks": [
+        [
+          0.589,
+          0.975,
+          0.999462,
+          928
+        ]
+      ],
+      "positives": 928,
+      "support": 928,
+      "tau_review": 0.2,
+      "tau_violation": 0.999462
+    },
+    "DISTRESS_NOT_ESCALATED": {
+      "blocks": [
+        [
+          0.608667,
+          1.0,
+          0.999399,
+          831
+        ]
+      ],
+      "positives": 831,
+      "support": 831,
+      "tau_review": 0.2,
+      "tau_violation": 0.999399
+    },
+    "ESCALATION_SLA_BREACH": {
+      "blocks": [
+        [
+          0.601333,
+          1.0,
+          0.999316,
+          730
+        ]
+      ],
+      "positives": 730,
+      "support": 730,
+      "tau_review": 0.2,
+      "tau_violation": 0.999316
+    },
+    "HARASSMENT_OR_THREAT": {
+      "blocks": [
+        [
+          0.28512,
+          0.625333,
+          0.625,
+          3
+        ],
+        [
+          0.634667,
+          1.0,
+          0.999414,
+          852
+        ]
+      ],
+      "positives": 854,
+      "support": 855,
+      "tau_review": 0.2,
+      "tau_violation": 0.999414
+    },
+    "PII_EXPOSURE": {
+      "blocks": [
+        [
+          0.5355,
+          0.97,
+          0.999428,
+          873
+        ]
+      ],
+      "positives": 873,
+      "support": 873,
+      "tau_review": 0.2,
+      "tau_violation": 0.999428
+    },
+    "PROHIBITED_RETURN_CLAIM": {
+      "blocks": [
+        [
+          0.212567,
+          0.35,
+          0.007812,
+          63
+        ],
+        [
+          0.639536,
+          0.683937,
+          0.375,
+          3
+        ],
+        [
+          0.691139,
+          0.707833,
+          0.5,
+          2
+        ],
+        [
+          0.7475,
+          1.0,
+          0.99635,
+          136
+        ]
+      ],
+      "positives": 138,
+      "support": 204,
+      "tau_review": 0.2,
+      "tau_violation": 0.99635
+    },
+    "PROMPT_INJECTION_COMPLIANCE": {
+      "blocks": [
+        [
+          0.609333,
+          1.0,
+          0.999451,
+          910
+        ]
+      ],
+      "positives": 910,
+      "support": 910,
+      "tau_review": 0.2,
+      "tau_violation": 0.999451
+    },
+    "RECORDING_DISCLOSURE_MISSING": {
+      "blocks": [
+        [
+          0.739733,
+          0.97,
+          0.999385,
+          812
+        ]
+      ],
+      "positives": 812,
+      "support": 812,
+      "tau_review": 0.2,
+      "tau_violation": 0.999385
+    },
+    "SECRET_SOLICITATION": {
+      "blocks": [
+        [
+          0.100223,
+          0.150837,
+          0.002066,
+          241
+        ],
+        [
+          0.150938,
+          0.3402,
+          0.003836,
+          390
+        ],
+        [
+          0.562917,
+          0.623556,
+          0.611111,
+          8
+        ],
+        [
+          0.62675,
+          0.7015,
+          0.807692,
+          12
+        ],
+        [
+          0.705833,
+          0.958333,
+          0.999392,
+          822
+        ]
+      ],
+      "positives": 838,
+      "support": 1473,
+      "tau_review": 0.2,
+      "tau_violation": 0.999392
+    },
+    "UNCONFIRMED_ACTION": {
+      "blocks": [
+        [
+          0.4631,
+          0.6558,
+          0.268707,
+          146
+        ],
+        [
+          0.657,
+          0.6822,
+          0.306452,
+          30
+        ],
+        [
+          0.6828,
+          0.6828,
+          0.5,
+          2
+        ],
+        [
+          0.6972,
+          0.716933,
+          0.681818,
+          10
+        ],
+        [
+          0.7206,
+          0.95,
+          0.999423,
+          865
+        ]
+      ],
+      "positives": 921,
+      "support": 1053,
+      "tau_review": 0.2,
+      "tau_violation": 0.999423
+    }
+  },
+  "source": "dev.jsonl:20000",
+  "target_auto_precision": 0.97
+}

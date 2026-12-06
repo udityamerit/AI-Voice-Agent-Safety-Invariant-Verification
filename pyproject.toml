@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools==75.6.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voiceaudit"
+version = "1.0.0"
+description = "Deterministic, calibrated policy and safety auditor for AI voice-agent call transcripts"
+readme = "README.md"
+requires-python = ">=3.12"
+# The auditor itself uses the Python standard library only: no runtime dependencies.
+dependencies = []
+
+[project.optional-dependencies]
+# pinned with hashes in requirements-dev.txt (pip-compile --generate-hashes)
+dev = ["pytest==8.3.4", "hypothesis==6.122.3"]
+
+[project.scripts]
+voiceaudit = "voiceaudit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -p no:cacheprovider"
